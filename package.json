@@ -1,0 +1,27 @@
+{
+  "name": "vasustores-3d-ecommerce",
+  "version": "1.0.0",
+  "description": "Enterprise 3D Modular E-Commerce Web Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Building static assets... Done.'",
+    "test": "jest --coverage"
+  },
+  "keywords": [
+    "ecommerce",
+    "3d",
+    "javascript",
+    "web"
+  ],
+  "author": "Vasustores Team",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
