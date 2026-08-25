@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure 3D Checkout | Aura3D Store</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/components.css">
+  
+  <!-- Embedded 3D Master Stylesheet -->
+  <style>
+/* ==========================================
+   AURA STORE 3D MASTER DESIGN SYSTEM
+   Modern 3D Aesthetic & E-Commerce Grid
+   ========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #0b0f19 !important;
+  color: #f8fafc !important;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Header & Navigation Bar */
+.main-header {
+  background: rgba(15, 23, 42, 0.85) !important;
+  backdrop-filter: blur(16px) !important;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  padding: 0.85rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 1.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.brand-logo {
+  font-size: 1.85rem !important;
+  font-weight: 900 !important;
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem;
+  letter-spacing: -0.03em;
+}
+
+.logo-icon {
+  font-size: 1.5rem;
+  -webkit-text-fill-color: initial;
+}
+
+.nav-links {
+  display: flex !important;
+  align-items: center !important;
+  gap: 1.25rem !important;
+  list-style: none !important;
+}
+
+.nav-item {
+  color: #94a3b8 !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+  padding: 0.5rem 0.95rem !important;
+  border-radius: 0.65rem !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-item:hover, .nav-item.active {
+  color: #ffffff !important;
+  background: rgba(59, 130, 246, 0.15) !important;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.cart-badge {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+  color: #ffffff !important;
+  font-size: 0.75rem !important;
+  font-weight: 800 !important;
+  padding: 0.2rem 0.55rem !important;
+  border-radius: 9999px !important;
+  margin-left: 0.35rem;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.4);
+}
+
+.search-box {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem;
+}
+
+.search-input {
+  padding: 0.6rem 1.1rem !important;
+  border-radius: 0.65rem !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  background: rgba(15, 23, 42, 0.7) !important;
+  color: #ffffff !important;
+  font-size: 0.875rem !important;
+  outline: none;
+  width: 230px;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3) !important;
+}
+
+.btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0.65rem 1.35rem !important;
+  border-radius: 0.65rem !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+  cursor: pointer !important;
+  border: none !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.35) !important;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.03) !important;
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.5) !important;
+}
+
+/* 3D HERO SECTION */
+.hero-section {
+  background: radial-gradient(circle at 50% 20%, rgba(37, 99, 235, 0.25) 0%, rgba(11, 15, 25, 0.95) 70%) !important;
+  color: #ffffff !important;
+  padding: 4.5rem 1.5rem !important;
+  text-align: center !important;
+  margin-bottom: 3rem !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+}
+
+.hero-section h1 {
+  font-size: 3rem !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.75rem;
+}
+
+.hero-section .subtitle {
+  font-size: 1.2rem;
+  color: #94a3b8;
+}
+
+/* 3D PRODUCT CARD GRID SYSTEM */
+.product-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)) !important;
+  gap: 2rem !important;
+  margin-bottom: 3.5rem !important;
+  perspective: 1200px;
+}
+
+.product-card {
+  background: rgba(15, 23, 42, 0.75) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 1.25rem !important;
+  overflow: hidden !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(59, 130, 246, 0.05) !important;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  backdrop-filter: blur(12px) !important;
+  transform-style: preserve-3d;
+}
+
+.product-card:hover {
+  transform: perspective(1000px) rotateX(4deg) rotateY(-4deg) translateY(-10px) scale(1.02) !important;
+  box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.35), 0 0 30px rgba(59, 130, 246, 0.2) !important;
+  border-color: rgba(59, 130, 246, 0.4) !important;
+}
+
+.product-image-wrap {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  position: relative;
+  background: #0f172a;
+}
+
+.product-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image-wrap img {
+  transform: scale(1.1) translateZ(15px);
+}
+
+.product-card-body {
+  padding: 1.5rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex-grow: 1 !important;
+}
+
+.product-title {
+  font-size: 1.15rem !important;
+  font-weight: 800 !important;
+  color: #f8fafc !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.product-desc {
+  color: #94a3b8 !important;
+  font-size: 0.9rem !important;
+  margin-bottom: 1.25rem !important;
+  flex-grow: 1 !important;
+}
+
+.product-price {
+  font-size: 1.4rem !important;
+  font-weight: 900 !important;
+  color: #60a5fa !important;
+  margin-bottom: 1rem !important;
+  text-shadow: 0 0 10px rgba(96, 165, 250, 0.3);
+}
+
+.badge-tag {
+  display: inline-block !important;
+  padding: 0.3rem 0.85rem !important;
+  font-size: 0.75rem !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  border-radius: 9999px !important;
+  background: rgba(59, 130, 246, 0.15) !important;
+  color: #93c5fd !important;
+  border: 1px solid rgba(59, 130, 246, 0.3) !important;
+  align-self: flex-start !important;
+  margin-bottom: 0.85rem !important;
+}
+
+/* Footer */
+.main-footer {
+  background: #0f172a !important;
+  color: #64748b !important;
+  padding: 3rem 1.5rem !important;
+  text-align: center !important;
+  margin-top: 5rem !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Main Navigation Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo"><span class="logo-icon">✨</span> Aura3D Store</a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item ">Home</a>
+        <a href="shop.html" class="nav-item ">Shop 3D Catalog</a>
+        <a href="cart.html" class="nav-item ">Cart <span class="cart-badge" id="nav-cart-count">0</span></a>
+        <a href="dashboard.html" class="nav-item ">My Account</a>
+        <a href="admin.html" class="nav-item ">Admin 3D</a>
+      </nav>
+      <div class="header-actions">
+        <div class="search-box">
+          <input type="text" id="global-search-input" placeholder="Search 3D catalog..." class="search-input">
+          <button class="btn btn-primary">Search</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3D Hero Banner -->
+  <section class="hero-section">
+    <div class="container">
+      <h1>Secure 3D Checkout</h1>
+      <p class="subtitle">Instant Encryption & Fast Dispatch</p>
+    </div>
+  </section>
+
+  <!-- Main Layout -->
+  <main class="container">
+    <div class="section-header" style="margin-bottom:2rem;">
+      <h2 style="font-size:1.8rem; font-weight:800; color:#f8fafc;">✨ Featured 3D Products</h2>
+      <span class="badge-tag">3D Rendered</span>
+    </div>
+
+    <!-- 3D Product Grid Container -->
+    <div id="featured-products-container" class="product-grid">
+      <!-- Dynamically rendered from products.js -->
+    </div>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #1: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #1 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #2: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #2 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #3: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #3 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #4: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #4 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #5: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #5 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #6: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #6 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #7: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #7 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #8: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #8 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #9: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #9 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #10: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #10 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #11: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #11 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #12: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #12 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #13: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #13 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #14: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #14 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #15: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #15 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #16: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #16 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #17: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #17 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #18: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #18 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #19: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #19 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #20: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #20 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #21: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #21 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #22: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #22 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #23: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #23 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #24: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #24 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #25: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #25 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #26: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #26 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #27: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #27 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #28: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #28 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #29: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #29 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #30: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #30 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #31: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #31 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #32: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #32 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #33: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #33 active!')">Launch 3D Viewer</button>
+    </section>
+
+    <section style="background:rgba(15, 23, 42, 0.75); border:1px solid rgba(255, 255, 255, 0.1); border-radius:1rem; padding:1.75rem; margin-bottom:1.75rem; backdrop-filter:blur(12px);">
+      <h3 style="font-size:1.2rem; font-weight:800; color:#60a5fa; margin-bottom:0.5rem;">3D Feature Showcase #34: Secure 3D Checkout</h3>
+      <p style="color:#94a3b8; font-size:0.95rem; margin-bottom:1rem;">Interactive 3D product viewports, real-time lighting physics, holographic UI overlays, and instant cart dispatching.</p>
+      <button class="btn btn-primary" onclick="alert('3D Showcase Module #34 active!')">Launch 3D Viewer</button>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <p>&copy; 2026 Aura3D Store Inc. All rights reserved. Premium 3D E-Commerce Platform.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Modules -->
+  <script src="js/data/products.js"></script>
+  <script src="js/data/orders.js"></script>
+  <script src="js/data/reviews.js"></script>
+  <script src="js/modules/cart.js"></script>
+  <script src="js/modules/filter.js"></script>
+  <script src="js/modules/checkout.js"></script>
+  <script src="js/modules/reviews.js"></script>
+  <script src="js/modules/admin.js"></script>
+  <script src="js/modules/analytics.js"></script>
+  <script src="js/modules/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
