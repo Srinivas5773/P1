@@ -1,0 +1,715 @@
+/* Module Stylesheet: PRODUCT */
+
+.product-element-node-1 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-2 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-3 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-4 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-5 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-6 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-7 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-8 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-9 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-10 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-11 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-12 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-13 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-14 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-15 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-16 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-17 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-18 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-19 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-20 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-21 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-22 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-23 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-24 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-25 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-26 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-27 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-28 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-29 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-30 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-31 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-32 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-33 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-34 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-35 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-36 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-37 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-38 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-39 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-40 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-41 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-42 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-43 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-44 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-45 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-46 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-47 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-48 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-49 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-50 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-51 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-52 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-53 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-54 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-55 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-56 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-57 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-58 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-59 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-60 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-61 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-62 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-63 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-64 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-65 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-66 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-67 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-68 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-69 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-70 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-71 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-72 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-73 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-74 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-75 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-76 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-77 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-78 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-79 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-80 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-81 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-82 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-83 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-84 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-85 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-86 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-87 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-88 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-89 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-90 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-91 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-92 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-93 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-94 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-95 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-96 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-97 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-98 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-99 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-100 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-101 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-102 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-103 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-104 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-105 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-106 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-107 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-108 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-109 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-110 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-111 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-112 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-113 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-114 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-115 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 0px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-116 {
+  margin-top: calc(0.5rem + 0px);
+  padding: calc(0.75rem + 1px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-117 {
+  margin-top: calc(0.5rem + 1px);
+  padding: calc(0.75rem + 2px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-118 {
+  margin-top: calc(0.5rem + 2px);
+  padding: calc(0.75rem + 3px);
+  border-radius: 0.5rem;
+}
+
+.product-element-node-119 {
+  margin-top: calc(0.5rem + 3px);
+  padding: calc(0.75rem + 4px);
+  border-radius: 0.5rem;
+}
